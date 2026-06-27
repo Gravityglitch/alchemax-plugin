@@ -1,0 +1,11 @@
+{
+  "name": "alchemax-plugin",
+  "description": "Standalone MCP plugin for deploying Docker apps to AWS EC2",
+  "version": "0.1.0",
+  "mcpServers": {
+    "alchemax-plugin": {
+      "command": "python",
+      "args": ["-m", "alchemax_plugin.server"]
+    }
+  }
+}
