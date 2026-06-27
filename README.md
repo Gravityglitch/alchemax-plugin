@@ -13,17 +13,34 @@ A lightweight, infrastructure-as-code plugin that provisions a single EC2 instan
 
 ## Installation
 
-```bash
-# Clone and install
-git clone https://github.com/anthropics/alchemax-plugin
-cd alchemax-plugin
-uv venv
-source .venv/bin/activate
-uv pip install -e .
+### Claude Code
 
-# Verify
-alchemax-plugin --version
+```bash
+claude mcp add alchemax-plugin -- uvx alchemax-plugin
 ```
+
+### Opencode
+
+Add to your `opencode.json`:
+
+```json
+{
+  "mcpServers": {
+    "alchemax-plugin": {
+      "command": "uvx",
+      "args": ["alchemax-plugin"]
+    }
+  }
+}
+```
+
+### Any MCP client
+
+```bash
+pip install alchemax-plugin
+```
+
+Then point your client at the `alchemax-plugin` command.
 
 ## Setup
 
